@@ -1,0 +1,6 @@
+{
+  "name": "Inda AI",
+  "description": "Conversational search engine with transparent tracing, prompt versioning, searchable history, and actionable thought trails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
